@@ -1,9 +1,15 @@
 # Prerequisites
 
 - Your Discord User has "Manage Server" Permissions for the intended server
-- Cloned repository
+- Cloned repository with `config.json` file created from the `README`
 
 # Steps
+
+- [Creating the Discord Application](#Creating-the-Discord-Application)
+- [Getting the Guild ID](#Getting-the-Guild-ID)
+- [Getting the Playlist ID](#Getting-the-Playlist-ID)
+
+# Creating the Discord Application
 
 1. Navigate to the [Discord Developer Portal](https://discord.com/developers/applications)
 2. Click "New Application" in the top right
@@ -24,3 +30,11 @@
     - User Slash Commands
 9. Copy the URL below the Permissions box and paste it into your web browser
 10. Choose a server to invite the bot to and click "Authorize"
+
+# Getting the Guild ID
+
+1.
+
+# Getting the Playlist ID
+
+1.
