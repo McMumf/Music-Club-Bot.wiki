@@ -33,8 +33,7 @@
 
 # Getting the Guild ID
 
-1.
-
-# Getting the Playlist ID
-
-1.
+1. Go to "User Settings"
+2. Go to "Advanced" and enable "Developer Mode"
+3. Exit out of settings
+4. Right click on the intended server and click "Copy ID"
