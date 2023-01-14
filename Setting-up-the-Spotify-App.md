@@ -1,8 +1,6 @@
 # Prerequisites
 
 - Spotify Account
-- Spotify Playlist
-  - Preferably a collaborative one for a Music Club :D
 
 # Steps
 
